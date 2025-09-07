@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
+  <title>sticky</title>
+  <g fill="none" fill-opacity=".1" fill-rule="evenodd">
+    <rect width="10" height="10" style="fill: rgb(255, 255, 255);"/>
+    <text style="font-family: Roboto; white-space: pre; stroke-width: 1px;" x="-238.53" y="8.713">/home/astro/projects/typst_test/charged-ieee/tape.svg</text>
+  </g>
+</svg>
